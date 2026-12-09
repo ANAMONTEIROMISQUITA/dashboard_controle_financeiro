@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diário Financeiro</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=UnifrakturCook:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Diário Financeiro</h1>
+  <p class="vol">vol. 1 · o primeiro caderno</p>
+  <svg class="squig" viewBox="0 0 400 24" preserveAspectRatio="none"><path d="M0 12 C30 0 40 24 70 12 S110 0 140 12 S190 24 220 12 S270 0 300 12 S360 24 400 12" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+  <nav>
+    <button data-v="inicio">início</button><button data-v="mov">movimentos</button>
+    <button data-v="orc">orçamento</button><button data-v="metas">metas</button>
+    <button data-v="rel">relatório</button><button data-v="extras">extras</button>
+    <button data-act="calm" id="calmbtn">modo calmo</button>
+  </nav>
+</header>
+<main id="view"></main>
+<dialog id="modal"></dialog>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
