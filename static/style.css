@@ -1,0 +1,316 @@
+:root {
+  --bg: #f4f6f9;
+  --ink: #15171c;
+  --blue: #b8c7dd;
+  --slate: #7f93b0;
+  --moss: #9fb08c;
+  --amber: #d9962b;
+  --red: #c25a5a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 'DM Sans', sans-serif;
+  background-image: radial-gradient(var(--blue) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+header {
+  text-align: center;
+  padding: 28px 16px 8px;
+}
+
+h1 {
+  font: 700 clamp(2.4rem, 7vw, 4rem)/1 'UnifrakturCook', serif;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.vol {
+  font: 1.3rem 'Patrick Hand';
+  margin: 2px 0;
+}
+
+.squig {
+  width: min(420px, 80%);
+  height: 20px;
+  color: var(--ink);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+nav button,
+.btn {
+  font: 1.15rem 'Patrick Hand';
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  padding: 2px 16px;
+  cursor: pointer;
+}
+
+nav button.on,
+.pri {
+  background: var(--blue);
+}
+
+nav button:hover,
+.btn:hover {
+  background: var(--amber);
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 12px 16px 60px;
+}
+
+h3 {
+  font: 1.5rem 'Patrick Hand';
+  margin: 0 0 8px;
+}
+
+.paper,
+.card,
+dialog form {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 16px 22px 14px 24px;
+  padding: 14px 16px;
+  box-shadow: 4px 4px 0 var(--blue);
+  margin-bottom: 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  margin: 0;
+}
+
+.card small {
+  font: 1.1rem 'Patrick Hand';
+  display: block;
+}
+
+.card b {
+  font-size: 1.7rem;
+}
+
+.click {
+  cursor: pointer;
+  background: var(--blue);
+}
+
+.pos {
+  color: #4d7a3c;
+}
+
+.neg {
+  color: var(--red);
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1.5px dashed var(--slate);
+}
+
+.row > i {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  flex: none;
+}
+
+.row > span:nth-of-type(1) {
+  flex: 1;
+  min-width: 0;
+}
+
+.row small {
+  display: block;
+  color: #555;
+}
+
+.row em {
+  font-style: normal;
+  font-weight: 700;
+}
+
+.acts button,
+.x {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.bar {
+  height: 14px;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.bar > div {
+  height: 100%;
+  background: var(--moss);
+}
+
+.bar.warn > div {
+  background: var(--amber);
+}
+
+.bar.over > div {
+  background: var(--red);
+}
+
+.alert {
+  border: 2px dashed var(--red);
+  border-radius: 14px;
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+.alert.warn {
+  border-color: var(--amber);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input,
+select,
+textarea {
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 5px 9px;
+  background: #fff;
+  max-width: 100%;
+}
+
+dialog {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  width: min(420px, 92vw);
+}
+
+dialog::backdrop {
+  background: #15171c88;
+}
+
+dialog label {
+  display: block;
+  margin-bottom: 8px;
+  font: 1.1rem 'Patrick Hand';
+}
+
+dialog input,
+dialog select {
+  width: 100%;
+}
+
+.end {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.cal {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.cal div {
+  min-height: 54px;
+  border: 1.5px solid var(--slate);
+  border-radius: 8px;
+  font-size: 0.8rem;
+  padding: 2px;
+}
+
+.cal .h {
+  min-height: 0;
+  border: 0;
+  font: 1rem 'Patrick Hand';
+}
+
+.cal .s {
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.empty {
+  font: 1.2rem 'Patrick Hand';
+  color: #555;
+  padding: 10px 0;
+}
+
+.calm .chartbox {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .cal div {
+    min-height: 44px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card {
+    transition: transform 0.15s;
+  }
+
+  .card:hover {
+    transform: rotate(-1deg);
+  }
+}
